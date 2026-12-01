@@ -1,0 +1,15 @@
+{
+  "name": "voice-notes-to-family-update",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An elder's daily voice notes → weekly family update",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
